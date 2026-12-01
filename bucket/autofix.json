@@ -1,12 +1,12 @@
 {
-    "version": "0.5.0",
+    "version": "0.5.1",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/trustabl/agent-network-access-probe/releases/download/v0.5.0/autofix_0.5.0_windows_amd64.zip",
+            "url": "https://github.com/trustabl/agent-network-access-probe/releases/download/v0.5.1/autofix_0.5.1_windows_amd64.zip",
             "bin": [
                 "autofix.exe"
             ],
-            "hash": "b9ef67229d53b79ec8cb51539a44b04c2d8c0f9b68b2dc62a743244c9e2879c8"
+            "hash": "87ebb49e43b07a56200bcae54febab8a3eb30c95230a697a35f69db3089a5841"
         }
     },
     "homepage": "https://github.com/trustabl/agent-network-access-probe",
